@@ -1,23 +1,25 @@
-### Shlok Bendkule
+# Shlok Bendkule (`l4rp7`)
 
-Formal verification in Lean 4, combinatorial and computational number theory, and OEIS sequence conjectures.
+Self-taught AI Engineer working on **Recursive Self-Improvement (RSI)**, **Agentic Harness Engineering**, and **Custom AI Architectures** — building and testing experimental models and verification loops from scratch on CPU/edge hardware and constrained GPUs.
 
-#### Focus Areas
-- **Formal Verification**: Kernel-verified proofs and disproofs in Lean 4 (`v4.33.1`) with Mathlib (zero `sorry`, zero `native_decide`, standard axioms only).
-- **Number Theory & Combinatorics**: Experimental number theory, integer sequence conjectures, and combinatorial geometry.
+## Primary Focus — AI Engineering & Custom Architectures
 
-#### Active Contributions (`google-deepmind/formal-conjectures`)
-- google-deepmind/formal-conjectures#8598 — `OEIS/189409`: disprove `conjecture_1` via explicit counterexample `n = 9`
-- google-deepmind/formal-conjectures#8617 — `Arxiv/2607.05739`: prove `x_eq_tan_sum_arctan`
-- google-deepmind/formal-conjectures#8618 — `ErdosProblems/780`: prove `erdos_780.variants.sharp`
-- google-deepmind/formal-conjectures#8620 — `ErdosProblems/704`: prove `erdos_704.variants.cube_colouring`
-- google-deepmind/formal-conjectures#8621 — `ErdosProblems/1069`: prove `erdos_1069.variants.lattice`
-- google-deepmind/formal-conjectures#8622 — `ErdosProblems/1070`: prove `erdos_1070.variants.moser_spindle`
+### Recursive Self-Improvement (RSI) & Continual Weight Adaptation
+- **Verified RSI Loops:** Closed-loop self-improvement harnesses with locked held-out benchmarks, strict retention guardrails (`retention_nll` and ternary sign-locks), and deterministic keep/revert rollbacks.
+- **Null-Space & Plastic-Expert Rewriting (`NS-MoE-RSI`):** Continual weight adaptation for looped MoE transformers that freezes retention-critical experts while selectively updating plastic experts to prevent catastrophic forgetting.
+- **Retention-Importance Ternary Sign-Lock (`RI-TSL`):** Gradient-sensitivity sign-locking for discrete ternary weights during distillation, non-gradient weight surgery, and multi-generation RSI.
 
-#### Standalone Proof Archive
-- [l4rp7/formal-conjectures-proofs](https://github.com/l4rp7/formal-conjectures-proofs) — Standalone archive of kernel-verified Lean 4 proofs and disproofs of OEIS conjectures.
+### Custom AI Architectures & Low-Level Systems
+- **Pure-Rust 1.58-Bit Ternary Engine (`ternary_rust_lab`):** Zero-Python training and inference stack in Rust using hand-written AVX2/FMA add/sub ternary kernels (zero floating-point weight multiplies) and packed 2-bit `.t158` serialization.
+- **Looped & Wave-Loop Architectures:** Built `TernaryWaveLoop` — combining a depth-conditioned **Ternary Anchored Loop-Stability Gate (`TALSG`)**, causal depthwise ternary short-conv, and Dead-Zone Revival (`DZR`) for latent-depth computation at sub-1M parameter scale (`2,347 tok/s` on 2-core CPU).
 
-#### OEIS Contributions (`Shlok Bendkule`)
-- **A189409** — Counterexample `n = 9` ($29^2 \mid a(9)$) disproving the squarefree conjecture
-- **A086766** — Counterexample `n = 104040` ($a(104040) = 0$) disproving Firoozbakht's 2015 conjecture
-- **A212334** — Proof of Peter Bala's 2021 congruence conjecture $a(p) \equiv 1 \pmod{p^5}$ for primes $p \ge 5$
+### Agentic Harness Engineering
+- **Deterministic Verification Harnesses:** Automated test/keep/revert loops, paired A/B evaluation harnesses, and role-symmetric contrastive verification to mitigate self-blindness in LLM code and math verification without model retraining.
+
+## Side Quest — Formal Verification & Experimental Math
+
+Outside of AI engineering, I work on Lean 4 formal verification and computational number theory:
+
+- **`google-deepmind/formal-conjectures` (Lean 4):** Pull requests `#8598`, `#8617`, `#8618`, `#8620`, `#8621`, and `#8622` (zero `sorry`, zero warnings, standard axioms only).
+- **Standalone Proof Archive:** `l4rp7/formal-conjectures-proofs` (`OEIS_189286`, `OEIS_189409`, `OEIS_212334`, `OEIS_86766`).
+- **OEIS Submissions:** Proposed drafts under Shlok Bendkule for `A189409` (counterexample at `n = 9`), `A086766` (counterexample at `n = 104040`), and `A212334` (proof of `a(p) ≡ 1 (mod p⁵)` for primes `p >= 5`).
