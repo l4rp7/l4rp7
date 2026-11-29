@@ -10,9 +10,8 @@ Self-taught AI Engineer working on **Recursive Self-Improvement (RSI)**, **Agent
 - **Retention-Importance Ternary Sign-Lock (`RI-TSL`):** Gradient-sensitivity sign-locking for discrete ternary weights during distillation, non-gradient weight surgery, and multi-generation RSI.
 
 ### Custom AI Architectures & Low-Level Systems
-- **Pure-Rust 1.58-Bit Ternary Engine (`ternary_rust_lab`):** Zero-Python training and inference stack in Rust using hand-written AVX2/FMA add/sub ternary kernels (zero floating-point weight multiplies) and packed 2-bit `.t158` serialization.
-- **Looped & Wave-Loop Architectures:** Built `TernaryWaveLoop` — combining a depth-conditioned **Ternary Anchored Loop-Stability Gate (`TALSG`)**, causal depthwise ternary short-conv, and Dead-Zone Revival (`DZR`) for latent-depth computation at sub-1M parameter scale (`2,347 tok/s` on 2-core CPU).
-
+- **Pure-Rust 1.58-Bit Ternary Engine ([`l4rp7/ternary-rust-lab`](https://github.com/l4rp7/ternary-rust-lab)):** Zero-Python training and inference stack in Rust using hand-written AVX2/FMA add/sub ternary kernels (zero floating-point weight multiplies), packed 2-bit `.t158` serialization (`0.00e0` `.fp32` parity), and `12/12` finite-difference gradient checks.
+- **Looped & Wave-Loop Architectures:** Built `TernaryWaveLoop` in [`l4rp7/ternary-rust-lab`](https://github.com/l4rp7/ternary-rust-lab) — combining a depth-conditioned **Ternary Anchored Loop-Stability Gate (`TALSG`)**, causal depthwise ternary short-conv, and Dead-Zone Revival (`DZR`) for latent-depth computation at sub-1M parameter scale (`21.67` held-out vs. `4.17` matched `BaselineBitNetSlim` control, `2,347 tok/s` on 2-core CPU).
 ### Agentic Harness Engineering
 - **Deterministic Verification Harnesses:** Automated test/keep/revert loops, paired A/B evaluation harnesses, and role-symmetric contrastive verification to mitigate self-blindness in LLM code and math verification without model retraining.
 
