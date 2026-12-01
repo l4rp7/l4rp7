@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://github.com/l4rp7/ternary-rust-lab">
     <img src="https://img.shields.io/badge/Rust-ternary--rust--lab-0D1117?style=flat-square&logo=rust&logoColor=D98A4E&labelColor=161B22" alt="ternary-rust-lab" />
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24713498.svg)](https://doi.org/10.5281/zenodo.24713498) [![Research Portfolio](https://img.shields.io/badge/Research_Portfolio-l4rp7.github.io-38bdf8?style=flat-square)](https://l4rp7.github.io/)
   </a>
   <a href="https://github.com/l4rp7/formal-conjectures-proofs">
     <img src="https://img.shields.io/badge/Lean%204-formal--conjectures--proofs-0D1117?style=flat-square&color=5CCFE6&labelColor=161B22" alt="formal-conjectures-proofs" />
