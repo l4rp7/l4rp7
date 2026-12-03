@@ -5,58 +5,89 @@
 <h1 align="center">Shlok Bendkule</h1>
 
 <p align="center">
-  <strong>Self-taught AI Engineer</strong> &nbsp;·&nbsp; Low-Level Systems &nbsp;·&nbsp; Lean 4 Formal Verification
+  <strong>Independent Researcher</strong> &nbsp;·&nbsp; Lean 4 Formal Mathematics &nbsp;·&nbsp; Discrete Geometry &amp; Graph Theory &nbsp;·&nbsp; AI Systems &amp; Compilers
 </p>
 
 <p align="center">
-  <a href="https://github.com/l4rp7/ternary-rust-lab">
-    <img src="https://img.shields.io/badge/Rust-ternary--rust--lab-0D1117?style=flat-square&logo=rust&logoColor=D98A4E&labelColor=161B22" alt="ternary-rust-lab" />
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24713498.svg)](https://doi.org/10.5281/zenodo.24713498) [![Research Portfolio](https://img.shields.io/badge/Research_Portfolio-l4rp7.github.io-38bdf8?style=flat-square)](https://l4rp7.github.io/) [![ORCID](https://img.shields.io/badge/ORCID-0009-0004-8376-4387-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-8376-4387)
+  <a href="https://l4rp7.github.io/">
+    <img src="https://img.shields.io/badge/Research_Portfolio-l4rp7.github.io-38bdf8?style=flat-square" alt="Research Portfolio" />
   </a>
-  <a href="https://github.com/l4rp7/formal-conjectures-proofs">
-    <img src="https://img.shields.io/badge/Lean%204-formal--conjectures--proofs-0D1117?style=flat-square&color=5CCFE6&labelColor=161B22" alt="formal-conjectures-proofs" />
+  <a href="https://doi.org/10.5281/zenodo.24713498">
+    <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24713498.svg" alt="DOI 10.5281/zenodo.24713498" />
+  </a>
+  <a href="https://orcid.org/0009-0004-8376-4387">
+    <img src="https://img.shields.io/badge/ORCID-0009--0004--8376--4387-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID 0009-0004-8376-4387" />
   </a>
   <a href="https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7">
-    <img src="https://img.shields.io/badge/DeepMind%20PRs-17%20open-0D1117?style=flat-square&color=D98A4E&labelColor=161B22" alt="google-deepmind/formal-conjectures PRs" />
+    <img src="https://img.shields.io/badge/DeepMind%20PRs-16%20upstream-0D1117?style=flat-square&color=D98A4E&labelColor=161B22" alt="google-deepmind/formal-conjectures PRs" />
+  </a>
+  <a href="https://github.com/l4rp7/vexil">
+    <img src="https://img.shields.io/badge/Vexil-v0.9.0-0D1117?style=flat-square&logo=rust&logoColor=D98A4E&labelColor=161B22" alt="Vexil v0.9.0" />
+  </a>
+  <a href="https://github.com/l4rp7/ternary-rust-lab">
+    <img src="https://img.shields.io/badge/Rust-ternary--rust--lab-0D1117?style=flat-square&logo=rust&logoColor=D98A4E&labelColor=161B22" alt="ternary-rust-lab" />
   </a>
   <a href="https://oeis.org/search?q=Shlok+Bendkule">
-    <img src="https://img.shields.io/badge/OEIS-Number%20Theory-0D1117?style=flat-square&color=5CCFE6&labelColor=161B22" alt="OEIS" />
+    <img src="https://img.shields.io/badge/OEIS-7%20Conjectures%20Resolved-0D1117?style=flat-square&color=5CCFE6&labelColor=161B22" alt="OEIS" />
   </a>
 </p>
 
 ---
 
-Building experimental AI architectures, **Recursive Self-Improvement (RSI)** loops, and deterministic **agentic verification harnesses** from scratch on CPU/edge hardware and constrained GPUs — alongside a side track in **Lean 4** formal verification and computational number theory.
+Independent researcher working across **Lean 4 formal verification**, **open problems in discrete geometry, graph theory, and number theory**, and **low-level AI systems & compilers** in zero-dependency Rust.
 
-### Research Tracks
+### Research & Systems Overview (Dec 2026)
 
-| Track | Primary Work | Stack | Focus |
+| Track | Primary Work | Stack | Verified Milestones |
 | :--- | :--- | :--- | :--- |
-| **Ternary Systems** | [`l4rp7/ternary-rust-lab`](https://github.com/l4rp7/ternary-rust-lab) | `Rust` `AVX2/FMA` | Pure-Rust 1.58-bit ternary training & inference, SIMD add/sub kernels, `TernaryWaveLoop` |
-| **RSI & Harnesses** | Continual adaptation & verification loops | `Rust` `Python` | `NS-MoE-RSI`, `RI-TSL` sign-locking, deterministic test/keep/revert & paired A/B harnesses |
-| **Formal Verification** | [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7) | `Lean 4` `Mathlib` | 17 open Lean 4 PRs (`0 sorry`, `0 warnings`, standard axioms only) |
-| **Proofs & OEIS** | [`l4rp7/formal-conjectures-proofs`](https://github.com/l4rp7/formal-conjectures-proofs) | `Lean 4` `OEIS` | Standalone kernel-verified proof archive & OEIS conjecture drafts |
+| **Formal Mathematics** | [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7) · [`formal-conjectures-proofs`](https://github.com/l4rp7/formal-conjectures-proofs) | `Lean 4` `Mathlib` | **65 verified theorems** (`0 sorry`), **16 upstream DeepMind PRs**, Zenodo [`10.5281/zenodo.24713498`](https://doi.org/10.5281/zenodo.24713498) |
+| **Discrete Geometry** | [*Cubes in Cubes*](https://erich-friedman.github.io/packing/cubincub/) · [`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026) | `SAT` `Exact Geometry` | **5 exact SAT-verified world records** (live-credited Dec 2026) + quadratic scaling family `m³ + 6⌊(m−1)²/4⌋` |
+| **Graph Theory** | *Written on the Wall II* (Graffiti.pc) · [`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026) | `Lean 4` `Graph Theory` | **2 open conjectures proved**: Conjecture 290 (2007) & Conjecture 432b (2010, verified across 31,826 graphs) |
+| **Number Theory (OEIS)** | [`OEIS`](https://oeis.org/search?q=Shlok+Bendkule) · [`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026) | `Lean 4` `OEIS` | **7 open conjectures resolved**: `A189202`, `A228885`, `A074216`, `A060264`, `A059442` (disproved), `A239455`, `A179929` |
+| **Compilers & AI Systems** | [`l4rp7/vexil`](https://github.com/l4rp7/vexil) · [`l4rp7/ternary-rust-lab`](https://github.com/l4rp7/ternary-rust-lab) | `Rust` `C11` `AVX2/FMA` | **Vexil v0.9.0** (13 zero-dep crates, 100% Oracle Eval @ `0.71 ms`) · **ternary-rust-lab** (`11,098 tok/s`, `6.05×` STE speedup) |
 
 ---
 
-### AI Engineering & Custom Architectures
+### Formal Mathematics (Lean 4)
 
-- **Pure-Rust 1.58-Bit Ternary Engine ([`ternary-rust-lab`](https://github.com/l4rp7/ternary-rust-lab))** — Zero-Python training and inference stack using hand-written AVX2/FMA add/sub ternary kernels (zero floating-point weight multiplies), packed 2-bit `.t158` serialization (`0.00e0` `.fp32` parity), and `12/12` finite-difference gradient checks.
-- **Looped & Wave-Loop Architectures (`TernaryWaveLoop`)** — Combines a depth-conditioned **Ternary Anchored Loop-Stability Gate (`TALSG`)**, causal depthwise ternary short-conv, and Dead-Zone Revival (`DZR`) for latent-depth computation at sub-1M parameter scale (`21.67` held-out vs. `4.17` matched `BaselineBitNetSlim` control, `2,347 tok/s` on 2-core CPU).
-- **Recursive Self-Improvement & Continual Weight Adaptation** — Closed-loop self-improvement harnesses with locked held-out benchmarks, strict retention guardrails (`retention_nll` and `RI-TSL` ternary sign-locks), deterministic keep/revert rollbacks, and Null-Space & Plastic-Expert Rewriting (`NS-MoE-RSI`).
-- **Deterministic Agentic Verification Harnesses** — Automated test/keep/revert loops, paired A/B evaluation harnesses, and role-symmetric contrastive verification to mitigate self-blindness in LLM code and math verification without model retraining.
+- **65 Kernel-Verified Theorems (`0 sorry`)** — Formalized in Lean 4 / Mathlib with standard axioms only (`[propext, Classical.choice, Quot.sound]`), archived on Zenodo ([`10.5281/zenodo.24713498`](https://doi.org/10.5281/zenodo.24713498)) under ORCID [`0009-0004-8376-4387`](https://orcid.org/0009-0004-8376-4387).
+- **16 Upstream PRs to [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7)** — Spanning Erdős problems, OEIS conjectures, arXiv open problems, graph theory, and classical theorems.
+- **Standalone Proof Archive ([`l4rp7/formal-conjectures-proofs`](https://github.com/l4rp7/formal-conjectures-proofs))** — Full reproducible Lean 4 proofs, SAT witnesses, and open-problem resolutions ([`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026)).
 
-### Formal Verification & Computational Number Theory
+### Discrete Geometry — *Cubes in Cubes* (Live-Credited Dec 2026)
 
-- **[`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7)** — 17 open Lean 4 pull requests (`0 sorry`, `0 warnings`, standard axioms `[propext, Classical.choice, Quot.sound]`):
-  - **Erdős Problems:** [`#8618`](https://github.com/google-deepmind/formal-conjectures/pull/8618), [`#8620`](https://github.com/google-deepmind/formal-conjectures/pull/8620), [`#8621`](https://github.com/google-deepmind/formal-conjectures/pull/8621), [`#8622`](https://github.com/google-deepmind/formal-conjectures/pull/8622), [`#8639`](https://github.com/google-deepmind/formal-conjectures/pull/8639), [`#8642`](https://github.com/google-deepmind/formal-conjectures/pull/8642), [`#8644`](https://github.com/google-deepmind/formal-conjectures/pull/8644), [`#8655`](https://github.com/google-deepmind/formal-conjectures/pull/8655)
-  - **OEIS Conjectures:** [`#8598`](https://github.com/google-deepmind/formal-conjectures/pull/8598) (`A189409`), [`#8637`](https://github.com/google-deepmind/formal-conjectures/pull/8637) (`A105751`), [`#8691`](https://github.com/google-deepmind/formal-conjectures/pull/8691) (`A206911`)
-  - **arXiv, Graph Theory & Classical Theorems:** [`#8617`](https://github.com/google-deepmind/formal-conjectures/pull/8617), [`#8636`](https://github.com/google-deepmind/formal-conjectures/pull/8636), [`#8641`](https://github.com/google-deepmind/formal-conjectures/pull/8641), [`#8645`](https://github.com/google-deepmind/formal-conjectures/pull/8645), [`#8656`](https://github.com/google-deepmind/formal-conjectures/pull/8656), [`#8692`](https://github.com/google-deepmind/formal-conjectures/pull/8692)
-- **Standalone Proof Archive ([`formal-conjectures-proofs`](https://github.com/l4rp7/formal-conjectures-proofs))** — Kernel-verified Lean 4 proofs and disproofs (`OEIS_189286`, `OEIS_189409`, `OEIS_212334`, `OEIS_86766`, and standalone conjecture formalizations).
-- **OEIS Contributions** — Proposed drafts under Shlok Bendkule for [`A086766`](https://oeis.org/A086766) (counterexample at `n = 104040`) and [`A212334`](https://oeis.org/A212334) (proof of `a(p) ≡ 1 (mod p⁵)` for primes `p ≥ 5`), plus counterexample `n = 9` for [`A189409`](https://oeis.org/A189409).
+5 exact SAT-verified world records live-credited on Erich Friedman's [*Cubes in Cubes*](https://erich-friedman.github.io/packing/cubincub/) archive (proofs & witnesses in [`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026)):
+
+| Unit Cubes $n$ | Container Side Length $s(n)$ | Result |
+| :--- | :--- | :--- |
+| `n = 35` | `3.88758888` | Tightened world record |
+| `n = 36` | `3 + 2√2/3` | Exact SAT-verified world record |
+| `n = 86` | `4 + 2√2/3` | Exact SAT-verified world record |
+| `n = 156` | `5 + 2√2/3` | Exact SAT-verified world record |
+| `n = 258` | `6 + 2√2/3` | Exact SAT-verified world record |
+
+- **Quadratic Scaling Construction:** $m^3 + 6\lfloor(m-1)^2/4\rfloor$ unit cubes in side length $m + 2\sqrt{2}/3$ — yielding `397` for `m = 7` and `584` for `m = 8`.
+
+### Graph Theory — *Written on the Wall II* (Graffiti.pc)
+
+2 open conjectures from DeLaViña's *Written on the Wall II* proved ([`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026)):
+
+- **Conjecture 290 (2007)** — Proved $\gamma_t(G) \le k \cdot \Delta(G)$.
+- **Conjecture 432b (2010)** — Proved independent domination bound, computationally verified across `31,826` graphs.
+
+### Number Theory & Combinatorics (OEIS)
+
+7 open OEIS conjectures resolved ([`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026)):
+
+- [`A189202`](https://oeis.org/A189202) · [`A228885`](https://oeis.org/A228885) · [`A074216`](https://oeis.org/A074216) · [`A060264`](https://oeis.org/A060264) · [`A059442`](https://oeis.org/A059442) *(disproved)* · [`A239455`](https://oeis.org/A239455) · [`A179929`](https://oeis.org/A179929)
+
+### AI Systems & Compilers
+
+- **[Vexil v0.9.0 (`l4rp7/vexil`)](https://github.com/l4rp7/vexil)** — AI-native programming language and compiler built from **13 zero-dependency Rust crates** with a self-hosting lexer, parser, and C11 codegen backend. Green CI with `74/74` Rust unit tests, `29/29` E2E tests, and **100% 30-case Oracle Eval @ `0.71 ms`**.
+- **[`ternary-rust-lab` (`l4rp7/ternary-rust-lab`)](https://github.com/l4rp7/ternary-rust-lab)** — Pure-Rust 1.58-bit ternary training and inference engine using hand-written **AVX2/FMA** add/sub kernels hitting **`11,098 tok/s`** and a **`6.05×` STE speedup**, with packed 2-bit `.t158` serialization (`0.00e0` `.fp32` parity) and looped `TernaryWaveLoop` / `NS-MoE-RSI` research.
 
 ---
 
 <p align="center">
-  <sub>Rust · Lean 4 · Python · AVX2/FMA · Formal Systems</sub>
+  <sub>Lean 4 · Rust · C11 · AVX2/FMA · SAT · Formal Systems · <a href="https://l4rp7.github.io/">l4rp7.github.io</a></sub>
 </p>
