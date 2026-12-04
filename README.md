@@ -5,7 +5,7 @@
 <h1 align="center">Shlok Bendkule</h1>
 
 <p align="center">
-  <strong>Independent Researcher</strong> &nbsp;·&nbsp; Lean 4 Formal Mathematics &nbsp;·&nbsp; Discrete Geometry &amp; Coding Theory &nbsp;·&nbsp; AI Systems &amp; Compilers
+  <strong>Independent Researcher</strong> &nbsp;·&nbsp; Lean 4 Formal Mathematics &nbsp;·&nbsp; Ramsey &amp; Fast Matrix Multiplication &nbsp;·&nbsp; Discrete Geometry &amp; Coding Theory &nbsp;·&nbsp; AI Systems &amp; Compilers
 </p>
 
 <p align="center">
@@ -34,13 +34,15 @@
 
 ---
 
-Independent researcher working across **Lean 4 formal verification**, **open problems in discrete geometry, coding theory, combinatorial designs, graph theory, and number theory**, and **low-level AI systems & compilers** in zero-dependency Rust.
+Independent researcher working across **Lean 4 formal verification**, **open problems in Ramsey theory, fast matrix multiplication, discrete geometry, coding theory, combinatorial designs, graph theory, and number theory**, and **low-level AI systems & compilers** in zero-dependency Rust.
 
-### Research & Systems Overview (Release `v1.3.0` · Dec 2026)
+### Research & Systems Overview (Release `v1.4.0` · Dec 2026)
 
 | Track | Primary Work | Stack | Verified Milestones |
 | :--- | :--- | :--- | :--- |
-| **Formal Mathematics** | [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7) · [`formal-conjectures-proofs`](https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.3.0) | `Lean 4` `Mathlib` | **65 verified theorems** (`0 sorry`), **16 upstream DeepMind PRs**, Zenodo [`10.5281/zenodo.24713498`](https://doi.org/10.5281/zenodo.24713498) |
+| **Ramsey & Van der Waerden** | [`leaps-in-bounds` PR #241](https://github.com/daniel-munro/leaps-in-bounds/pull/241) · [PR #242](https://github.com/daniel-munro/leaps-in-bounds/pull/242) · [`ramsey_vdw_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/ramsey_vdw_dec2026) | `Graph6` `Exact Verifier` | **4 world records**: $R(7,15) \ge 589$ (+36), $W(8,4) \ge 14{,}504$ (+2,636 / +22.2%), $W(9,4) \ge 29{,}602$ (+108), $W(10,4) \ge 48{,}903$ (+3) |
+| **Fast Matrix Multiplication** | [`fmm_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/fmm_dec2026) · [`verify_fmm_records.py`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/fmm_dec2026/verify_fmm_records.py) | `2-adic Hensel` `Brent Tensors` | **13 world records** (191.1M Brent eqs, 0 errors): $\langle 6,16,25 \rangle : 1496$ ($\mathbb{Q}$), 9 over $\mathbb{Z}_T$, $\langle 6,10,25 \rangle : 960$ ($\mathbb{Z}[1/2]$), 2 over $\mathbb{F}_2$ |
+| **Formal Mathematics** | [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7) · [`formal-conjectures-proofs`](https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.4.0) | `Lean 4` `Mathlib` | **65 verified theorems** (`0 sorry`), **16 upstream DeepMind PRs**, Zenodo [`10.5281/zenodo.24713498`](https://doi.org/10.5281/zenodo.24713498) |
 | **Discrete Geometry** | [*Cubes in Cubes*](https://erich-friedman.github.io/packing/cubincub/) · [Unified Preprint](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/2026_Cubes_in_Cubes_Quadratic_Packing.pdf) · **Packomania (`crc_700`)** | `SAT` `mpmath` `Exact Geometry` | **5 live cube-packing records** (`n=35..258`) + `n=397, 584` scaling · **3 live `crc_700` circle records** (`N=50, 63, 67`, 65-digit verified) |
 | **Coding Theory & Designs** | **CodeTables.de ($\mathbb{F}_5$)** · **La Jolla Covering Repository (LJCR)** | `Magma` `Exhaustive Verifiers` | **2 live $\mathbb{F}_5$ code records** (`[84, 9, 55]_5`, `[83, 9, 54]_5`) · **LJCR** $C(45, 14, 3) \le 58$ (`0 / 14,190` uncovered triples) |
 | **Graph Theory** | *Written on the Wall II* (Graffiti.pc) · [`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026) | `Lean 4` `Graph Theory` | **2 open conjectures proved**: Conjecture 290 (2007) & Conjecture 432b (2010, verified across 31,826 graphs) |
@@ -49,11 +51,27 @@ Independent researcher working across **Lean 4 formal verification**, **open pro
 
 ---
 
+### Ramsey Theory & Van der Waerden World Records (Release `v1.4.0`)
+
+Four new lower-bound records archived in [`ramsey_vdw_dec2026/`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/ramsey_vdw_dec2026) with exact witnesses and independent verifier ([`verify_ramsey_vdw.py`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/ramsey_vdw_dec2026/verify_ramsey_vdw.py)):
+
+- **$R(7, 15) \ge 589$** (beats `553` by **+36**) — 588-vertex 274-regular circulant graph ([`leaps-in-bounds` PR #241](https://github.com/daniel-munro/leaps-in-bounds/pull/241)).
+- **$W(8, 4) \ge 14{,}504$** (beats `11,868` by **+2,636, +22.2%**), **$W(9, 4) \ge 29{,}602$** (+108), and **$W(10, 4) \ge 48{,}903$** (+3) — 0 monochromatic 4-APs ([`leaps-in-bounds` PR #242](https://github.com/daniel-munro/leaps-in-bounds/pull/242)).
+
+### Fast Matrix Multiplication World Records (Release `v1.4.0`)
+
+Thirteen exact bilinear matrix multiplication schemes archived in [`fmm_dec2026/`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/fmm_dec2026) and exhaustively verified with 0 errors across all 191,100,616 Brent tensor equations ([`verify_fmm_records.py`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/fmm_dec2026/verify_fmm_records.py)):
+
+- **Characteristic-0 ($\mathbb{Q}$ via 2-adic Hensel lift)**: $\langle 6, 16, 25 \rangle : 1496$ (&minus;2).
+- **Characteristic-0 ($\mathbb{Z}_T = \{-1, 0, 1\}$, 9 records)**: $\langle 4, 15, 23 \rangle : 905$ (&minus;7), $\langle 4, 18, 23 \rangle : 1075$ (&minus;9), $\langle 4, 21, 26 \rangle : 1415$ (&minus;7), $\langle 10, 17, 30 \rangle : 3065$ (&minus;16), $\langle 10, 18, 29 \rangle : 3100$ (&minus;20), $\langle 10, 18, 31 \rangle : 3300$ (&minus;20), $\langle 10, 21, 23 \rangle : 2885$ (&minus;23), $\langle 10, 19, 27 \rangle : 3075$ (&minus;29), $\langle 10, 19, 30 \rangle : 3400$ (&minus;32).
+- **Characteristic-0 ($\mathbb{Z}[1/2]$)**: $\langle 6, 10, 25 \rangle : 960$ (&minus;6).
+- **Finite field ($\mathbb{F}_2$)**: $\langle 8, 8, 12 \rangle : 500$ (&minus;4) and $\langle 10, 16, 16 \rangle : 1555$ (&minus;5).
+
 ### Formal Mathematics (Lean 4)
 
 - **65 Kernel-Verified Theorems (`0 sorry`)** — Formalized in Lean 4 / Mathlib with standard axioms only (`[propext, Classical.choice, Quot.sound]`), archived on Zenodo ([`10.5281/zenodo.24713498`](https://doi.org/10.5281/zenodo.24713498)) under ORCID [`0009-0004-8376-4387`](https://orcid.org/0009-0004-8376-4387).
 - **16 Upstream PRs to [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7)** — Spanning Erdős problems, OEIS conjectures, arXiv open problems, graph theory, and classical theorems.
-- **Standalone Proof Archive ([`l4rp7/formal-conjectures-proofs` · Release `v1.3.0`](https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.3.0))** — Full reproducible Lean 4 proofs, SAT/exact witnesses, verifiers, and open-problem resolutions ([`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026)).
+- **Standalone Proof Archive ([`l4rp7/formal-conjectures-proofs` · Release `v1.4.0`](https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.4.0))** — Full reproducible Lean 4 proofs, Ramsey/VdW & FMM witnesses, SAT/exact verifiers, and open-problem resolutions ([`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026)).
 
 ### Discrete Geometry — *Cubes in Cubes* & Unified Preprint (Live-Credited Dec 2026)
 
