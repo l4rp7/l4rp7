@@ -5,7 +5,7 @@
 <h1 align="center">Shlok Bendkule</h1>
 
 <p align="center">
-  <strong>Independent Researcher</strong> &nbsp;·&nbsp; Lean 4 Formal Mathematics &nbsp;·&nbsp; Discrete Geometry &amp; Graph Theory &nbsp;·&nbsp; AI Systems &amp; Compilers
+  <strong>Independent Researcher</strong> &nbsp;·&nbsp; Lean 4 Formal Mathematics &nbsp;·&nbsp; Discrete Geometry &amp; Coding Theory &nbsp;·&nbsp; AI Systems &amp; Compilers
 </p>
 
 <p align="center">
@@ -34,14 +34,15 @@
 
 ---
 
-Independent researcher working across **Lean 4 formal verification**, **open problems in discrete geometry, graph theory, and number theory**, and **low-level AI systems & compilers** in zero-dependency Rust.
+Independent researcher working across **Lean 4 formal verification**, **open problems in discrete geometry, coding theory, combinatorial designs, graph theory, and number theory**, and **low-level AI systems & compilers** in zero-dependency Rust.
 
-### Research & Systems Overview (Dec 2026)
+### Research & Systems Overview (Release `v1.3.0` · Dec 2026)
 
 | Track | Primary Work | Stack | Verified Milestones |
 | :--- | :--- | :--- | :--- |
-| **Formal Mathematics** | [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7) · [`formal-conjectures-proofs`](https://github.com/l4rp7/formal-conjectures-proofs) | `Lean 4` `Mathlib` | **65 verified theorems** (`0 sorry`), **16 upstream DeepMind PRs**, Zenodo [`10.5281/zenodo.24713498`](https://doi.org/10.5281/zenodo.24713498) |
-| **Discrete Geometry** | [*Cubes in Cubes*](https://erich-friedman.github.io/packing/cubincub/) · [`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026) | `SAT` `Exact Geometry` | **5 exact SAT-verified world records** (live-credited Dec 2026) + quadratic scaling family `m³ + 6⌊(m−1)²/4⌋` |
+| **Formal Mathematics** | [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7) · [`formal-conjectures-proofs`](https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.3.0) | `Lean 4` `Mathlib` | **65 verified theorems** (`0 sorry`), **16 upstream DeepMind PRs**, Zenodo [`10.5281/zenodo.24713498`](https://doi.org/10.5281/zenodo.24713498) |
+| **Discrete Geometry** | [*Cubes in Cubes*](https://erich-friedman.github.io/packing/cubincub/) · [Unified Preprint](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/2026_Cubes_in_Cubes_Quadratic_Packing.pdf) · **Packomania (`crc_700`)** | `SAT` `mpmath` `Exact Geometry` | **5 live cube-packing records** (`n=35..258`) + `n=397, 584` scaling · **3 live `crc_700` circle records** (`N=50, 63, 67`, 65-digit verified) |
+| **Coding Theory & Designs** | **CodeTables.de ($\mathbb{F}_5$)** · **La Jolla Covering Repository (LJCR)** | `Magma` `Exhaustive Verifiers` | **2 live $\mathbb{F}_5$ code records** (`[84, 9, 55]_5`, `[83, 9, 54]_5`) · **LJCR** $C(45, 14, 3) \le 58$ (`0 / 14,190` uncovered triples) |
 | **Graph Theory** | *Written on the Wall II* (Graffiti.pc) · [`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026) | `Lean 4` `Graph Theory` | **2 open conjectures proved**: Conjecture 290 (2007) & Conjecture 432b (2010, verified across 31,826 graphs) |
 | **Number Theory (OEIS)** | [`OEIS`](https://oeis.org/search?q=Shlok+Bendkule) · [`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026) | `Lean 4` `OEIS` | **7 open conjectures resolved**: `A189202`, `A228885`, `A074216`, `A060264`, `A059442` (disproved), `A239455`, `A179929` |
 | **Compilers & AI Systems** | [`l4rp7/vexil`](https://github.com/l4rp7/vexil) · [`l4rp7/ternary-rust-lab`](https://github.com/l4rp7/ternary-rust-lab) | `Rust` `C11` `AVX2/FMA` | **Vexil v0.9.0** (13 zero-dep crates, 100% Oracle Eval @ `0.71 ms`) · **ternary-rust-lab** (`11,098 tok/s`, `6.05×` STE speedup) |
@@ -52,11 +53,11 @@ Independent researcher working across **Lean 4 formal verification**, **open pro
 
 - **65 Kernel-Verified Theorems (`0 sorry`)** — Formalized in Lean 4 / Mathlib with standard axioms only (`[propext, Classical.choice, Quot.sound]`), archived on Zenodo ([`10.5281/zenodo.24713498`](https://doi.org/10.5281/zenodo.24713498)) under ORCID [`0009-0004-8376-4387`](https://orcid.org/0009-0004-8376-4387).
 - **16 Upstream PRs to [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7)** — Spanning Erdős problems, OEIS conjectures, arXiv open problems, graph theory, and classical theorems.
-- **Standalone Proof Archive ([`l4rp7/formal-conjectures-proofs`](https://github.com/l4rp7/formal-conjectures-proofs))** — Full reproducible Lean 4 proofs, SAT witnesses, and open-problem resolutions ([`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026)).
+- **Standalone Proof Archive ([`l4rp7/formal-conjectures-proofs` · Release `v1.3.0`](https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.3.0))** — Full reproducible Lean 4 proofs, SAT/exact witnesses, verifiers, and open-problem resolutions ([`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026)).
 
-### Discrete Geometry — *Cubes in Cubes* (Live-Credited Dec 2026)
+### Discrete Geometry — *Cubes in Cubes* & Unified Preprint (Live-Credited Dec 2026)
 
-5 exact SAT-verified world records live-credited on Erich Friedman's [*Cubes in Cubes*](https://erich-friedman.github.io/packing/cubincub/) archive (proofs & witnesses in [`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026)):
+5 exact SAT-verified world records live-credited on Erich Friedman's [*Cubes in Cubes*](https://erich-friedman.github.io/packing/cubincub/) archive, plus quadratic scaling packings `n = 397, 584` and the unified preprint ([`2026_Cubes_in_Cubes_Quadratic_Packing.pdf`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/2026_Cubes_in_Cubes_Quadratic_Packing.pdf)):
 
 | Unit Cubes $n$ | Container Side Length $s(n)$ | Result |
 | :--- | :--- | :--- |
@@ -65,19 +66,27 @@ Independent researcher working across **Lean 4 formal verification**, **open pro
 | `n = 86` | `4 + 2√2/3` | Exact SAT-verified world record |
 | `n = 156` | `5 + 2√2/3` | Exact SAT-verified world record |
 | `n = 258` | `6 + 2√2/3` | Exact SAT-verified world record |
+| `n = 397` (`m = 7`) | `7 + 2√2/3` | Exact SAT-verified quadratic packing ([verifier](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/verify_397_cubes_exact.py)) |
+| `n = 584` (`m = 8`) | `8 + 2√2/3` | Exact SAT-verified quadratic packing ([verifier](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/verify_584_cubes_exact.py)) |
 
-- **Quadratic Scaling Construction:** $m^3 + 6\lfloor(m-1)^2/4\rfloor$ unit cubes in side length $m + 2\sqrt{2}/3$ — yielding `397` for `m = 7` and `584` for `m = 8`.
+- **Quadratic Scaling Construction:** $m^3 + 6\lfloor(m-1)^2/4\rfloor$ unit cubes in side length $m + 2\sqrt{2}/3$.
+
+### Circle Packing, Coding Theory & Combinatorial Designs (Release `v1.3.0`)
+
+- **Packomania (`crc_700`)** — **3 new live records** ($N = 50, 63, 67$) independently verified to 65-digit `mpmath` precision ([`packomania_crc700_N50_N63_N67.txt`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/packomania_crc700_N50_N63_N67.txt) · [`verify_packomania_crc700.py`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/verify_packomania_crc700.py)).
+- **CodeTables.de ($\mathbb{F}_5$)** — **2 new live lower-bound records** ($[84, 9, 55]_5$ and $[83, 9, 54]_5$), confirmed by exhaustive minimum-distance verification ([`codetables_gf5_84_9_55.magma`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/codetables_gf5_84_9_55.magma) · [`verify_codetables_gf5_84_9_55.py`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/verify_codetables_gf5_84_9_55.py)).
+- **La Jolla Covering Repository (LJCR)** — **$C(45, 14, 3) \le 58$** (`0 / 14,190` uncovered triples, improving the LJCR upper bound from `59`) ([`ljcr_C_45_14_3_b58.txt`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/ljcr_C_45_14_3_b58.txt) · [`verify_ljcr_C_45_14_3_b58.py`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/verify_ljcr_C_45_14_3_b58.py)).
 
 ### Graph Theory — *Written on the Wall II* (Graffiti.pc)
 
 2 open conjectures from DeLaViña's *Written on the Wall II* proved ([`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026)):
 
-- **Conjecture 290 (2007)** — Proved $\gamma_t(G) \le k \cdot \Delta(G)$.
-- **Conjecture 432b (2010)** — Proved independent domination bound, computationally verified across `31,826` graphs.
+- **Conjecture 290 (2007)** — Proved $\gamma_t(G) \le k \cdot \Delta(G)$ ([`#290 PDF`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/2026_WOWII_Conjecture_290_LaTeX.pdf)).
+- **Conjecture 432b (2010)** — Proved independent domination bound, computationally verified across `31,826` graphs ([`#432b PDF`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/2026_WOWII_Conjecture_432b_LaTeX.pdf)).
 
 ### Number Theory & Combinatorics (OEIS)
 
-7 open OEIS conjectures resolved ([`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026)):
+7 open OEIS conjectures resolved ([`OEIS_Comments_Dec2026.md`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/OEIS_Comments_Dec2026.md)):
 
 - [`A189202`](https://oeis.org/A189202) · [`A228885`](https://oeis.org/A228885) · [`A074216`](https://oeis.org/A074216) · [`A060264`](https://oeis.org/A060264) · [`A059442`](https://oeis.org/A059442) *(disproved)* · [`A239455`](https://oeis.org/A239455) · [`A179929`](https://oeis.org/A179929)
 
