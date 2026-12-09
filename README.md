@@ -15,6 +15,9 @@
   <a href="https://doi.org/10.5281/zenodo.24713498">
     <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24713498.svg" alt="DOI 10.5281/zenodo.24713498" />
   </a>
+  <a href="https://aixiv.online/abs/2612.02722">
+    <img src="https://img.shields.io/badge/aiXiv-2612.02722-B91C1C?style=flat-square" alt="aiXiv:2612.02722" />
+  </a>
   <a href="https://orcid.org/0009-0004-8376-4387">
     <img src="https://img.shields.io/badge/ORCID-0009--0004--8376--4387-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID 0009-0004-8376-4387" />
   </a>
