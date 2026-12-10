@@ -5,7 +5,7 @@
 <h1 align="center">Shlok Bendkule</h1>
 
 <p align="center">
-  <strong>Independent Researcher</strong> &nbsp;·&nbsp; Lean 4 Formal Mathematics &nbsp;·&nbsp; Ramsey &amp; Fast Matrix Multiplication &nbsp;·&nbsp; Discrete Geometry &amp; Coding Theory &nbsp;·&nbsp; AI Systems &amp; Compilers
+  <strong>AI Systems &amp; Formal Verification Researcher</strong> &nbsp;·&nbsp; Local Recursive Self-Improvement &nbsp;·&nbsp; LLM Reasoning &nbsp;·&nbsp; Lean 4 &amp; Open-Problem Mathematics &nbsp;·&nbsp; Zero-Dependency Rust
 </p>
 
 <p align="center">
@@ -38,6 +38,18 @@
 ---
 
 Independent researcher working across **Lean 4 formal verification**, **open problems in Ramsey theory, fast matrix multiplication, discrete geometry, coding theory, combinatorial designs, graph theory, and number theory**, and **low-level AI systems & compilers** in zero-dependency Rust.
+
+### AI Systems, Reasoning & Compilers
+
+| Project | Role | Stack | Verified Highlights |
+| :--- | :--- | :--- | :--- |
+| **[`ns-rsi` (`v0.5.0`)](https://github.com/l4rp7/ns-rsi)** | Local Recursive Self-Improvement Daemon | `Python` `PyTorch` `GGUF` `LoRA` | **2&times; held-out `Pass@4` (12.50% vs. 6.25%)** on `Qwen2.5-1.5B-Instruct` with `9.58e-14` null-space residual, `<5ms` Shadow-Adapter hot-swap, and pure-Python GGUF v3 export (`ollama` / `llama.cpp`) |
+| **[`cognitive-debiasing`](https://github.com/l4rp7/cognitive-debiasing)** | Zero-Bloat LLM Reasoning Skill | `SKILL.md` `AGENTS.md` `.cursorrules` | **~180-token silent skill** neutralizing sycophancy, anchoring, sunk-cost loops, and framing bias with **25–30% shorter replies** and zero psychology jargon |
+| **[`eidolyn`](https://github.com/l4rp7/eidolyn)** | Local AI Game NPC Runtime | `Rust` `Gemma 4 E2B` `Kokoro-82M` | `~1.9 GB` VRAM local NPC sidecar for Unity, Unreal & Godot with 5W spatial episodic memory and zero-VRAM `40 fps` lip-sync |
+| **[`ternary-rust-lab`](https://github.com/l4rp7/ternary-rust-lab)** | 1.58-Bit Ternary Neural Engine | `Rust` `AVX2/FMA` | Hand-written SIMD add/sub kernels hitting **`11,098 tok/s`** and **`6.05&times;` STE speedup** with exact `.fp32` parity |
+| **[`vexil` (`v0.9.0`)](https://github.com/l4rp7/vexil)** | AI-Native Systems Language & Compiler | `Rust` `C11` `WASM 2.0` | **13 zero-dependency crates**, self-hosting lexer/parser, **100% 30-case Oracle Eval @ `0.71 ms`** |
+
+---
 
 ### Research & Systems Overview (Release `v1.5.0` · Dec 5, 2026)
 
