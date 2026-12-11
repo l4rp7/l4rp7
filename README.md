@@ -12,8 +12,8 @@
   <a href="https://l4rp7.github.io/">
     <img src="https://img.shields.io/badge/Research_Portfolio-l4rp7.github.io-38bdf8?style=flat-square" alt="Research Portfolio" />
   </a>
-  <a href="https://doi.org/10.5281/zenodo.24713498">
-    <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24713498.svg" alt="DOI 10.5281/zenodo.24713498" />
+  <a href="https://doi.org/10.5281/zenodo.24713497">
+    <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24713497.svg" alt="DOI 10.5281/zenodo.24713497" />
   </a>
   <a href="https://aixiv.online/abs/2612.02722">
     <img src="https://img.shields.io/badge/aiXiv-2612.02722-B91C1C?style=flat-square" alt="aiXiv:2612.02722" />
@@ -25,7 +25,7 @@
     <img src="https://img.shields.io/badge/DeepMind%20PRs-16%20upstream-0D1117?style=flat-square&color=D98A4E&labelColor=161B22" alt="google-deepmind/formal-conjectures PRs" />
   </a>
   <a href="https://github.com/l4rp7/vexil">
-    <img src="https://img.shields.io/badge/Vexil-v0.9.0-0D1117?style=flat-square&logo=rust&logoColor=D98A4E&labelColor=161B22" alt="Vexil v0.9.0" />
+    <img src="https://img.shields.io/badge/Vexil-v0.9.1-0D1117?style=flat-square&logo=rust&logoColor=D98A4E&labelColor=161B22" alt="Vexil v0.9.1" />
   </a>
   <a href="https://github.com/l4rp7/ternary-rust-lab">
     <img src="https://img.shields.io/badge/Rust-ternary--rust--lab-0D1117?style=flat-square&logo=rust&logoColor=D98A4E&labelColor=161B22" alt="ternary-rust-lab" />
@@ -43,21 +43,24 @@ Independent researcher working across **Lean 4 formal verification**, **open pro
 
 | Project | Role | Stack | Verified Highlights |
 | :--- | :--- | :--- | :--- |
-| **[`ns-rsi` (`v0.5.0`)](https://github.com/l4rp7/ns-rsi)** | Local Recursive Self-Improvement Daemon | `Python` `PyTorch` `GGUF` `LoRA` | **2&times; held-out `Pass@4` (12.50% vs. 6.25%)** on `Qwen2.5-1.5B-Instruct` with `9.58e-14` null-space residual, `<5ms` Shadow-Adapter hot-swap, and pure-Python GGUF v3 export (`ollama` / `llama.cpp`) |
+| **[`ns-rsi` (`v0.5.1`)](https://github.com/l4rp7/ns-rsi)** · [DOI](https://doi.org/10.5281/zenodo.25083205) | Local Recursive Self-Improvement Daemon | `Python` `PyTorch` `GGUF` `LoRA` | **2&times; held-out `Pass@4` (12.50% vs. 6.25%)** on `Qwen2.5-1.5B-Instruct` with `9.58e-14` null-space residual, `<5ms` Shadow-Adapter hot-swap, and pure-Python GGUF v3 export (`ollama` / `llama.cpp`) |
 | **[`cognitive-debiasing`](https://github.com/l4rp7/cognitive-debiasing)** | Zero-Bloat LLM Reasoning Skill | `SKILL.md` `AGENTS.md` `.cursorrules` | **~180-token silent skill** neutralizing sycophancy, anchoring, sunk-cost loops, and framing bias with **25–30% shorter replies** and zero psychology jargon |
-| **[`eidolyn`](https://github.com/l4rp7/eidolyn)** | Local AI Game NPC Runtime | `Rust` `Gemma 4 E2B` `Kokoro-82M` | `~1.9 GB` VRAM local NPC sidecar for Unity, Unreal & Godot with 5W spatial episodic memory and zero-VRAM `40 fps` lip-sync |
-| **[`ternary-rust-lab`](https://github.com/l4rp7/ternary-rust-lab)** | 1.58-Bit Ternary Neural Engine | `Rust` `AVX2/FMA` | Hand-written SIMD add/sub kernels hitting **`11,098 tok/s`** and **`6.05&times;` STE speedup** with exact `.fp32` parity |
-| **[`vexil` (`v0.9.0`)](https://github.com/l4rp7/vexil)** | AI-Native Systems Language & Compiler | `Rust` `C11` `WASM 2.0` | **13 zero-dependency crates**, self-hosting lexer/parser, **100% 30-case Oracle Eval @ `0.71 ms`** |
+| **[`eidolyn` (`v0.1.0`)](https://github.com/l4rp7/eidolyn)** · [DOI](https://doi.org/10.5281/zenodo.25083226) | Local AI Game NPC Runtime | `Rust` `Gemma 4 E2B` `Kokoro-82M` | `~1.9 GB` VRAM local NPC sidecar for Unity, Unreal & Godot with 5W spatial episodic memory and zero-VRAM `40 fps` lip-sync |
+| **[`ternary-rust-lab` (`v0.2.0`)](https://github.com/l4rp7/ternary-rust-lab)** · [DOI](https://doi.org/10.5281/zenodo.25083207) | 1.58-Bit Ternary Neural Engine | `Rust` `AVX2/FMA` | Hand-written SIMD add/sub kernels hitting **`11,098 tok/s`** and **`6.05&times;` STE speedup** with exact `.fp32` parity |
+| **[`vexil` (`v0.9.1`)](https://github.com/l4rp7/vexil)** · [DOI](https://doi.org/10.5281/zenodo.25083221) | AI-Native Systems Language & Compiler | `Rust` `C11` `WASM 2.0` | **13 zero-dependency crates**, self-hosting lexer/parser, **100% 30-case Oracle Eval @ `0.71 ms`** |
+| **[`pq-lattice-rs` (`v0.1.0`)](https://github.com/l4rp7/pq-lattice-rs)** · [DOI](https://doi.org/10.5281/zenodo.25083212) | Post-Quantum Crypto Crate | `Rust` `AVX2` | Zero-dependency pure-Rust NIST FIPS 204 **ML-DSA-65** & integer-only **FN-DSA / Falcon-512** verification and SIMD NTT benchmarks |
+| **[`crlem-v2` (`v0.3.1-alpha`)](https://github.com/l4rp7/crlem-v2)** | $E_8$ Lattice Episodic Memory | `Python` `PyTorch` `CSR` | Training-free exact 3-probe $E_8$ Gosset lattice memory targeting `10M` tokens in `1.491 GiB` VRAM *(CPU-verified core; T4 GPU receipts pending)* |
 
 ---
 
-### Research & Systems Overview (Release `v1.5.0` · Dec 5, 2026)
+### Research & Systems Overview (Release `v1.6.0` · Dec 11, 2026)
 
 | Track | Primary Work | Stack | Verified Milestones |
 | :--- | :--- | :--- | :--- |
+| **Erdős Problem #301** | [`erdos-301/`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/erdos-301) · [DOI `v1.6.0`](https://doi.org/10.5281/zenodo.25083203) | `C++ / Python` `Exact Verifier` | **New world-record asymptotic upper bound**: $f(N) \le (192041/244608 + o(1))N \approx 0.78509697\,N$ on $M = 1{,}441{,}440$ (dual-verified) |
 | **Ramsey & Van der Waerden** | [`ramsey_vdw_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/ramsey_vdw_dec2026) · [`leaps-in-bounds` #241](https://github.com/daniel-munro/leaps-in-bounds/pull/241) · [#242](https://github.com/daniel-munro/leaps-in-bounds/pull/242) | `Graph6` `C++ / Python Verifiers` | **7 world records**: $W(3,8)\ge 494{,}286$ (+107.3%), $W(3,7)\ge 70{,}361$ (+44.1%), $R(6,14)\ge 339$ (+5 / +45 lit.), $R(7,15)\ge 589$ (+36), $W(8..10,4)$ |
 | **Fast Matrix Multiplication** | [`fmm_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/fmm_dec2026) · [`verify_fmm_records_l4rp7.py`](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/fmm_dec2026/verify_fmm_records_l4rp7.py) | `LITA` `3-Prime CRT` `2-adic Hensel` | **19 world records**: **6 new $\mathbb{Q}$ records** (up to **&minus;102** on $\langle 18,20,20\rangle : 3892$) + 13 `v1.4.0` records ($\mathbb{Q}, \mathbb{Z}_T, \mathbb{Z}[1/2], \mathbb{F}_2$) |
-| **Formal Mathematics** | [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7) · [`formal-conjectures-proofs` `v1.5.0`](https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.5.0) | `Lean 4` `Mathlib` | **65 verified theorems** (`0 sorry`), **16 upstream DeepMind PRs**, Zenodo [`10.5281/zenodo.24713498`](https://doi.org/10.5281/zenodo.24713498) |
+| **Formal Mathematics** | [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7) · [`formal-conjectures-proofs` `v1.6.0`](https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.6.0) · [`frontier-math-harness` DOI](https://doi.org/10.5281/zenodo.25083216) | `Lean 4` `Mathlib` | **65 verified theorems** (`0 sorry`), **16 upstream DeepMind PRs**, Zenodo [`10.5281/zenodo.24713497`](https://doi.org/10.5281/zenodo.24713497) |
 | **Discrete Geometry** | [*Cubes in Cubes*](https://erich-friedman.github.io/packing/cubincub/) · [Unified Preprint](https://github.com/l4rp7/formal-conjectures-proofs/blob/main/open_resolutions_dec2026/2026_Cubes_in_Cubes_Quadratic_Packing.pdf) · **Packomania (`hsp6` & `crc_700`)** | `SAT` `Q(√2)` `mpmath 65d` | **Cubes in Cubes `n=35..820`** (new **`n=748–751`** at $4+4\sqrt{2}$ & **`n=820`** at $9+2\sqrt{2}/3$) · **4 Packomania records** (new 6D **`hsp6 N=151`** + `crc_700 N=50,63,67`) |
 | **Coding Theory & Designs** | **CodeTables.de ($\mathbb{F}_5$)** · **La Jolla Covering Repository (LJCR)** | `Quasi-Cyclic` `C++ / Python` | **3 $\mathbb{F}_5$ code records** (new **`[80,9,52]_5`**, 18.5-yr-old bound + `[84,9,55]_5`, `[83,9,54]_5`) · **2 LJCR records** (new **`C(28,13,4)≤53`** + `C(45,14,3)≤58`) |
 | **Graph Theory** | *Written on the Wall II* (Graffiti.pc) · [`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026) | `Graph Theory` `Exact Verifier` | **3 open conjectures proved**: **Conjecture 241** (2007, open 19+ yrs), **Conjecture 290** (2007) & **Conjecture 432b** (2010, 31,826 graphs verified) |
@@ -87,9 +90,9 @@ Nineteen exact bilinear matrix multiplication schemes archived in [`fmm_dec2026/
 
 ### Formal Mathematics (Lean 4)
 
-- **65 Kernel-Verified Theorems (`0 sorry`)** — Formalized in Lean 4 / Mathlib with standard axioms only (`[propext, Classical.choice, Quot.sound]`), archived on Zenodo ([`10.5281/zenodo.24713498`](https://doi.org/10.5281/zenodo.24713498)) under ORCID [`0009-0004-8376-4387`](https://orcid.org/0009-0004-8376-4387).
+- **65 Kernel-Verified Theorems (`0 sorry`)** — Formalized in Lean 4 / Mathlib with standard axioms only (`[propext, Classical.choice, Quot.sound]`), archived on Zenodo ([`10.5281/zenodo.24713497`](https://doi.org/10.5281/zenodo.24713497)) under ORCID [`0009-0004-8376-4387`](https://orcid.org/0009-0004-8376-4387).
 - **16 Upstream PRs to [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/pulls/l4rp7)** — Spanning Erdős problems, OEIS conjectures, arXiv open problems, graph theory, and classical theorems.
-- **Standalone Proof Archive ([`l4rp7/formal-conjectures-proofs` · Release `v1.5.0`](https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.5.0))** — Full reproducible Lean 4 proofs, Ramsey/VdW & FMM witnesses, SAT/exact verifiers, and open-problem resolutions ([`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026)).
+- **Standalone Proof Archive ([`l4rp7/formal-conjectures-proofs` · Release `v1.6.0`](https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.6.0))** — Full reproducible Lean 4 proofs, Ramsey/VdW & FMM witnesses, SAT/exact verifiers, and open-problem resolutions ([`open_resolutions_dec2026`](https://github.com/l4rp7/formal-conjectures-proofs/tree/main/open_resolutions_dec2026)).
 
 ### Discrete Geometry — *Cubes in Cubes* & Unified Preprint (Dec 2026)
 
