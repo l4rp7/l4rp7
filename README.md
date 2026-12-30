@@ -24,6 +24,9 @@
   <a href="https://pypi.org/project/libliving/">
     <img src="https://img.shields.io/badge/PyPI-libliving_v1.1.1-3776AB?style=flat-square&logo=python&logoColor=white" alt="libliving v1.1.1" />
   </a>
+  <a href="https://github.com/l4rp7/verified-science-proofs">
+    <img src="https://img.shields.io/badge/Verified_Science-Vexil_%2B_Lean_4-0EA5E9?style=flat-square" alt="verified-science-proofs" />
+  </a>
   <a href="https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.14.0">
     <img src="https://img.shields.io/badge/Lean_4_Proofs-v1.14.0-059669?style=flat-square" alt="formal-conjectures-proofs v1.14.0" />
   </a>
@@ -59,6 +62,7 @@ Independent researcher working across **Lean 4 formal verification**, **open pro
 
 | Track | Primary Work | Stack | Verified Milestones |
 | :--- | :--- | :--- | :--- |
+| **Triple-Oracle Verified Science** | [`verified-science-proofs`](https://github.com/l4rp7/verified-science-proofs) | `Vexil v3.2.1` `mpmath.iv` `Lean 4.33.1` | **Albouy–Cabral–Santos Problem 14** (`1+6, 1+7, 1+8` coorbital CCs: **11 $O(2)$-distinct classes**, full interval $LDL^\top$ inertia, **23/23 0-axiom Lean 4 theorems**) &middot; **5-Bus Lossy $K_5$ PV Power-Flow** (**10 disjoint equilibria**, uniform PSD margin, **5/5 0-axiom Lean 4 theorems**) |
 | **Dec 29&ndash;30 Non-OEIS Lean 4 Proofs** | [`formal-conjectures-proofs` `v1.12.0`&ndash;`v1.14.0`](https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.14.0) | `Pure Lean 4.33.1` | **8 new zero-dependency kernel-verified modules (`0 sorry`, standard axioms only)**: **MathOverflow #512655** (Keccak $\chi$ cyclic trace hyperplane theorem for all odd $n \ge 1$, 1,997 lines), **MathOverflow #516405** (Apollonian networks $\theta_2(G_m)/2^{m/2} \to \sqrt{2}$), **MathOverflow #488758 / Math.SE #5127941** (finite pointed magmas), **Graffiti.pc #174 / WOW-II #174** (infinite counterexample family), **MO #513835**, **MO #506902**, **MO #506166**, and **DeVos $\mathbb{Z}_p$ ($n=2$)** |
 | **Dec 27&ndash;28 Lean 4 Conjecture Proofs** | [`formal-conjectures-proofs` `v1.9.0`&ndash;`v1.11.0`](https://github.com/l4rp7/formal-conjectures-proofs/releases/tag/v1.14.0) · [`wowii-343-total-domination-lean4`](https://github.com/l4rp7/wowii-343-total-domination-lean4) | `Pure Lean 4.33.1 / 4.36.0` | **7 new kernel-verified modules (`0 sorry`, standard axioms only)**: **WOW-II #343** (open since 2009, Palomar Registry), **OEIS A068991** (Cloitre 2003), **OEIS A088827/A191432** (Rascoe 2022), **OEIS A367467/A367832/A328987** (Scheuerle 2023 + Barker/Spezia refutations), **OEIS A394815**, **OEIS A014865** (Dale 2020), and **Erdős #635 ($t=2$)** |
 | **Erdős Problems &amp; aiXiv Preprints** | [aiXiv `2612.03871`](https://aixiv.online/abs/2612.03871) · [`2612.03872`](https://aixiv.online/abs/2612.03872) · [`2612.03873`](https://aixiv.online/abs/2612.03873) · [`2612.02722`](https://aixiv.online/abs/2612.02722) | `Lean 4` `SAT/MILP` `C++` | **4 publicly listed aiXiv preprints** covering Erdős `#169` ($f(4)>4.441$, $f(6),f(8),f(9)$), `#153` ($\liminf > 28$), `#1011` (`63/75` orders closed), `#301` (`f(N) <= 0.785097 N`), `#796` (`A401834`), and `#7` (`A399152`) |
