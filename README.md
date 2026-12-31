@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://l4rp7.github.io/"><img src="https://img.shields.io/badge/Portfolio-l4rp7.github.io-0f172a?style=flat-square" alt="Portfolio" /></a>
   <a href="https://orcid.org/0009-0004-8376-4387"><img src="https://img.shields.io/badge/ORCID-0009--0004--8376--4387-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="https://crates.io/crates/vexil_cli"><img src="https://img.shields.io/badge/crates.io-vexil_v4.3.0-D98A4E?style=flat-square&logo=rust&logoColor=white" alt="Vexil on crates.io" /></a>
+  <a href="https://crates.io/crates/vexil_cli"><img src="https://img.shields.io/badge/crates.io-vexil_v4.4.0-D98A4E?style=flat-square&logo=rust&logoColor=white" alt="Vexil on crates.io" /></a>
   <a href="https://pypi.org/project/libliving/"><img src="https://img.shields.io/badge/PyPI-libliving_v1.1.1-3776AB?style=flat-square&logo=python&logoColor=white" alt="libliving on PyPI" /></a>
   <a href="https://doi.org/10.5281/zenodo.24713497"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24713497.svg" alt="Zenodo DOI" /></a>
 </p>
@@ -22,7 +22,7 @@ I build zero-dependency Rust compilers and systems software, local AI runtimes, 
 
 | Project | Install / Links | What It Does |
 | :--- | :--- | :--- |
-| **[`vexil`](https://github.com/l4rp7/vexil)** (`v4.3.0`) | `cargo install vexil_cli` · [crates.io](https://crates.io/crates/vexil_cli) · [Docs](https://l4rp7.github.io/vexil/) | Zero-dependency Rust systems &amp; scientific verification language (`13` crates on crates.io, C11/WASI backends, interval-arithmetic kernel, SHA-256 lockfiles, MCP tool server). |
+| **[`vexil`](https://github.com/l4rp7/vexil)** (`v4.4.0`) | `cargo install vexil_cli` · [crates.io](https://crates.io/crates/vexil_cli) · [Docs](https://l4rp7.github.io/vexil/) | Zero-dependency Rust systems &amp; scientific verification language (`13` crates on crates.io, C11/WASI backends, interval-arithmetic kernel, SHA-256 lockfiles, MCP tool server). |
 | **[`libliving`](https://github.com/l4rp7/libliving)** (`v1.1.1`) | `pip install libliving` · [PyPI](https://pypi.org/project/libliving/) | Read-write GGUF weight container in C11 and Python with crash-safe LoRA/delta WAL, DAG branches, and fused SIMD GEMV kernels. |
 | **[`pq-lattice-rs`](https://github.com/l4rp7/pq-lattice-rs)** (`v0.2.0`) | `cargo add pq-lattice-rs` · [crates.io](https://crates.io/crates/pq-lattice-rs) | Pure-Rust, zero-dependency post-quantum cryptography crate (ML-KEM-768, ML-DSA-65, Keccak, Falcon-512) verified against `195/195` NIST ACVP test vectors. |
 | **[`eidolyn`](https://github.com/l4rp7/eidolyn)** (`v0.2.0`) | `cargo install sidecar-daemon` · [crates.io](https://crates.io/crates/sidecar-daemon) | Local Rust AI NPC sidecar for Unity, Unreal, and Godot (`~1.9 GB` VRAM, spatial episodic memory, local TTS, lip-sync). |
