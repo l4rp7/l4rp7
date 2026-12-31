@@ -30,7 +30,7 @@ I build zero-dependency Rust compilers and systems software, local AI runtimes, 
 
 | Project | Install / Links | What It Does |
 | :--- | :--- | :--- |
-| **[`vexil`](https://github.com/l4rp7/vexil)** (`v4.4.0`) | `cargo install vexil_cli` · [crates.io](https://crates.io/crates/vexil_cli) · [Docs](https://l4rp7.github.io/vexil/) | Zero-dependency Rust systems &amp; scientific verification language (`13` crates on crates.io, C11/WASI backends, interval-arithmetic kernel, SHA-256 lockfiles, MCP tool server). |
+| **[`vexil`](https://github.com/l4rp7/vexil)** (`v4.4.3`) | `cargo install vexil_cli` · [crates.io](https://crates.io/crates/vexil_cli) · [Docs](https://l4rp7.github.io/vexil/) | Zero-dependency Rust systems &amp; scientific verification language (`13` crates on crates.io, C11/WASI backends, interval-arithmetic kernel, SHA-256 lockfiles, MCP tool server). |
 | **[`libliving`](https://github.com/l4rp7/libliving)** (`v1.1.1`) | `pip install libliving` · [PyPI](https://pypi.org/project/libliving/) | Read-write GGUF weight container in C11 and Python with crash-safe LoRA/delta WAL, DAG branches, and fused SIMD GEMV kernels. |
 | **[`pq-lattice-rs`](https://github.com/l4rp7/pq-lattice-rs)** (`v0.2.0`) | `cargo add pq-lattice-rs` · [crates.io](https://crates.io/crates/pq-lattice-rs) | Pure-Rust, zero-dependency post-quantum cryptography crate (ML-KEM-768, ML-DSA-65, Keccak, Falcon-512) verified against `195/195` NIST ACVP test vectors. |
 | **[`eidolyn`](https://github.com/l4rp7/eidolyn)** (`v0.2.0`) | `cargo install sidecar-daemon` · [crates.io](https://crates.io/crates/sidecar-daemon) | Local Rust AI NPC sidecar for Unity, Unreal, and Godot (`~1.9 GB` VRAM, spatial episodic memory, local TTS, lip-sync). |
