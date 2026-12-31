@@ -2,6 +2,14 @@
   <img src="./assets/banner.png" alt="Shlok Bendkule — Systems &amp; Formal Mathematics" width="100%" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/l4rp7-ascii-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/l4rp7-ascii-light.svg" />
+    <img src="./assets/l4rp7-ascii-dark.svg" alt="L4RP7" width="380" />
+  </picture>
+</p>
+
 <h1 align="center">Shlok Bendkule</h1>
 
 <p align="center">
@@ -38,6 +46,16 @@ I build zero-dependency Rust compilers and systems software, local AI runtimes, 
 | **[`crlem-v2`](https://github.com/l4rp7/crlem-v2)** &amp; **[`clo-memory`](https://github.com/l4rp7/clo-memory)** | [Zenodo (`crlem-v2`)](https://doi.org/10.5281/zenodo.25227643) · [Zenodo (`clo-memory`)](https://doi.org/10.5281/zenodo.25244750) | Training-free $E_8$ lattice and causal latent octree sparse-KV memory architectures for 10M–50M token context windows on a single GPU. |
 | **[`hybrid-blend`](https://github.com/l4rp7/hybrid-blend)** &amp; **[`ns-rsi`](https://github.com/l4rp7/ns-rsi)** | [Zenodo (`hybrid-blend`)](https://doi.org/10.5281/zenodo.25432029) · [Zenodo (`ns-rsi`)](https://doi.org/10.5281/zenodo.25083205) | Non-prefix KV cache composition for hybrid DeltaNet/Attention LLMs and null-space projection LoRA merging (`rsi.watch`). |
 | **[`muse-glimmer-wsp`](https://github.com/l4rp7/muse-glimmer-wsp)** &amp; **[`lqg-ks-cosmogenesis`](https://github.com/l4rp7/lqg-ks-cosmogenesis)** | [Observatory](https://l4rp7.github.io/lqg-ks-cosmogenesis/) · [Zenodo](https://doi.org/10.5281/zenodo.25229543) | Zero-training weight-space quantization/steering on 30B models and a DOP853 Loop Quantum Cosmology simulator with interactive browser observatory. |
+
+### Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/l4rp7/l4rp7/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/l4rp7/l4rp7/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/l4rp7/l4rp7/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</p>
 
 ### Contact
 
